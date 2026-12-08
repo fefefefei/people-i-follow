@@ -40,9 +40,3 @@
 - 同一人的多个平台放在同一个条目中。只保留主要内容入口。
 - 根据作者官网或本人账号之间的链接核对身份，再添加入口。
 - “我为什么关注”由我填写，可以留空。
-
-初始入口核对日期：2026-12-08。核对依据为作者官网、GitHub 个人页、本人演讲资料页及[Marina 的本人链接页](https://link.me/siliconvalleygirl)。此日期记录身份和链接关系的核对时间，不代表各平台的内容采集能力已经验证。
-
-## 灵感来源
-
-这份名单受到 [follow-builders](https://github.com/zarazhangrui/follow-builders) 的启发。
