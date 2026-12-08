@@ -13,7 +13,7 @@
 ### Lauren Tan（poteto）
 
 - 简介：软件工程师，参与 React Compiler 开发，分享 JavaScript、TypeScript 与前端工程经验。
-- 官方入口：[GitHub](https://github.com/poteto) · [X / Twitter](https://x.com/poteto) · [演讲资料](https://speakerdeck.com/poteto)
+- 官方入口：[GitHub](https://github.com/poteto) · [X / Twitter](https://x.com/poteto) 
 - 我为什么关注：
 
 ### Andrej Karpathy
